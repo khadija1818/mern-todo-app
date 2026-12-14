@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Global dark theme enhancement */
+body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e); /* Subtle gradient background */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif; /* Better font for readability */
+    transition: all 0.3s ease; /* Smooth transitions */
+}
+
+/* Custom scrollbar for better look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #2d3748;
+}
+::-webkit-scrollbar-thumb {
+    background: #4a5568;
+    border-radius: 4px;
+}
